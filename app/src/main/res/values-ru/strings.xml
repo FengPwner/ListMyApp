@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="consent_title">Доступ к установленным приложениям</string>
+    <string name="consent_message">Приложение читает список установленных приложений только для показа на устройстве и создания текста для отправки. Ничего не загружается на сервер.\n\nНажмите «Принять и загрузить».</string>
+    <string name="consent_agree">Принять и загрузить</string>
+    <string name="consent_deny">Не сейчас</string>
+    <string name="loading">Загрузка приложений…</string>
+    <string name="search_hint">Поиск по имени или пакету</string>
+    <string name="select_all">Выбрать все</string>
+    <string name="tab_all">Все</string>
+    <string name="tab_system">Системные</string>
+    <string name="tab_user">Пользовательские</string>
+    <string name="label_format">Формат</string>
+    <string name="label_detail">Содержание</string>
+    <string name="format_text">Обычный текст</string>
+    <string name="format_java">Java</string>
+    <string name="detail_basic">Только имена</string>
+    <string name="detail_full">+ Имя пакета</string>
+    <string name="share_button">Поделиться выбранными</string>
+    <string name="share_subject">Мой список приложений</string>
+    <string name="share_chooser_title">Отправить список приложений</string>
+    <string name="toast_no_selection">Сначала выберите приложения</string>
+    <string name="toast_refreshed">Список обновлён</string>
+    <string name="toast_no_browser">Нет браузера для открытия ссылки</string>
+    <string name="count_format">Показано %1$d / всего %2$d · выбрано %3$d</string>
+    <string name="empty_no_match">Нет подходящих приложений</string>
+    <string name="empty_no_auth">Доступ не разрешён.\nНажмите здесь, чтобы разрешить.</string>
+    <string name="action_refresh">Обновить</string>
+    <string name="action_about">О приложении</string>
+    <string name="about_title">О ListMyApp</string>
+    <string name="about_message">ListMyApp v1.1\n\nОтправляйте список установленных приложений текстом или кодом Java.\n\nАвтор: FengPwner</string>
+    <string name="about_open_github">Открыть GitHub</string>
+    <string name="author_footer">Автор: FengPwner</string>
+    <string name="app_icon_desc">Значок приложения</string>
+</resources>

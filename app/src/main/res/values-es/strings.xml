@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="consent_title">Acceso a apps instaladas</string>
+    <string name="consent_message">Esta app lee la lista de apps instaladas, solo para mostrarla en el dispositivo y generar texto para compartir. No se sube nada a ningún servidor.\n\nToca «Aceptar y cargar».</string>
+    <string name="consent_agree">Aceptar y cargar</string>
+    <string name="consent_deny">Ahora no</string>
+    <string name="loading">Cargando apps…</string>
+    <string name="search_hint">Buscar nombre o paquete</string>
+    <string name="select_all">Seleccionar todo</string>
+    <string name="tab_all">Todas</string>
+    <string name="tab_system">Sistema</string>
+    <string name="tab_user">Usuario</string>
+    <string name="label_format">Formato</string>
+    <string name="label_detail">Detalle</string>
+    <string name="format_text">Texto sin formato</string>
+    <string name="format_java">Java</string>
+    <string name="detail_basic">Solo nombres</string>
+    <string name="detail_full">+ Paquete</string>
+    <string name="share_button">Compartir seleccionadas</string>
+    <string name="share_subject">Mi lista de apps</string>
+    <string name="share_chooser_title">Compartir lista de apps</string>
+    <string name="toast_no_selection">Selecciona apps primero</string>
+    <string name="toast_refreshed">Lista actualizada</string>
+    <string name="toast_no_browser">No hay navegador para abrir el enlace</string>
+    <string name="count_format">%1$d visibles / %2$d en total · %3$d seleccionadas</string>
+    <string name="empty_no_match">No hay apps coincidentes</string>
+    <string name="empty_no_auth">Sin autorización todavía.\nToca aquí para autorizar.</string>
+    <string name="action_refresh">Actualizar</string>
+    <string name="action_about">Acerca de</string>
+    <string name="about_title">Acerca de ListMyApp</string>
+    <string name="about_message">ListMyApp v1.1\n\nComparte tu lista de apps instaladas como texto o código Java.\n\nAutor: FengPwner</string>
+    <string name="about_open_github">Abrir GitHub</string>
+    <string name="author_footer">Autor: FengPwner</string>
+    <string name="app_icon_desc">Icono de app</string>
+</resources>

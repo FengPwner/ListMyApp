@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="consent_title">インストール済みアプリ一覧の取得</string>
+    <string name="consent_message">このアプリは端末にインストール済みのアプリ一覧を読み取ります。端末内での表示と共有テキストの生成のみに使用し、サーバーには送信しません。\n\n「同意して読み込む」をタップしてください。</string>
+    <string name="consent_agree">同意して読み込む</string>
+    <string name="consent_deny">今はしない</string>
+    <string name="loading">アプリ一覧を読み込み中…</string>
+    <string name="search_hint">アプリ名・パッケージ名で検索</string>
+    <string name="select_all">すべて選択</string>
+    <string name="tab_all">すべて</string>
+    <string name="tab_system">システム</string>
+    <string name="tab_user">ユーザー</string>
+    <string name="label_format">形式</string>
+    <string name="label_detail">内容</string>
+    <string name="format_text">テキスト</string>
+    <string name="format_java">Java</string>
+    <string name="detail_basic">名前のみ</string>
+    <string name="detail_full">+ パッケージ名</string>
+    <string name="share_button">選択したアプリを共有</string>
+    <string name="share_subject">マイアプリ一覧</string>
+    <string name="share_chooser_title">アプリ一覧を共有</string>
+    <string name="toast_no_selection">先にアプリを選択してください</string>
+    <string name="toast_refreshed">一覧を更新しました</string>
+    <string name="toast_no_browser">リンクを開けるブラウザがありません</string>
+    <string name="count_format">表示 %1$d / 全 %2$d 件 · 選択 %3$d 件</string>
+    <string name="empty_no_match">該当するアプリがありません</string>
+    <string name="empty_no_auth">まだ許可されていません。\nここをタップして許可してください。</string>
+    <string name="action_refresh">更新</string>
+    <string name="action_about">このアプリについて</string>
+    <string name="about_title">ListMyApp について</string>
+    <string name="about_message">ListMyApp v1.1\n\nインストール済みアプリ一覧をテキストや Java コードでまとめて共有できます。\n\n作者：FengPwner</string>
+    <string name="about_open_github">GitHub を開く</string>
+    <string name="author_footer">作者：FengPwner</string>
+    <string name="app_icon_desc">アプリアイコン</string>
+</resources>

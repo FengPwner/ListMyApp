@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="consent_title">Zugriff auf installierte Apps</string>
+    <string name="consent_message">Diese App liest die Liste der installierten Apps – nur zur lokalen Anzeige und zum Erstellen von Teilen-Text. Es wird nichts hochgeladen.\n\nTippe auf „Zustimmen &amp; laden“.</string>
+    <string name="consent_agree">Zustimmen &amp; laden</string>
+    <string name="consent_deny">Später</string>
+    <string name="loading">Apps werden geladen…</string>
+    <string name="search_hint">Name oder Paket suchen</string>
+    <string name="select_all">Alle auswählen</string>
+    <string name="tab_all">Alle</string>
+    <string name="tab_system">System</string>
+    <string name="tab_user">Nutzer</string>
+    <string name="label_format">Format</string>
+    <string name="label_detail">Inhalt</string>
+    <string name="format_text">Nur Text</string>
+    <string name="format_java">Java</string>
+    <string name="detail_basic">Nur Namen</string>
+    <string name="detail_full">+ Paketname</string>
+    <string name="share_button">Auswahl teilen</string>
+    <string name="share_subject">Meine App-Liste</string>
+    <string name="share_chooser_title">App-Liste teilen</string>
+    <string name="toast_no_selection">Bitte zuerst Apps auswählen</string>
+    <string name="toast_refreshed">Liste aktualisiert</string>
+    <string name="toast_no_browser">Kein Browser zum Öffnen des Links</string>
+    <string name="count_format">%1$d angezeigt / %2$d gesamt · %3$d ausgewählt</string>
+    <string name="empty_no_match">Keine passenden Apps</string>
+    <string name="empty_no_auth">Noch nicht autorisiert.\nHier tippen, um zu autorisieren.</string>
+    <string name="action_refresh">Aktualisieren</string>
+    <string name="action_about">Über</string>
+    <string name="about_title">Über ListMyApp</string>
+    <string name="about_message">ListMyApp v1.1\n\nTeile deine installierten Apps als Text oder Java-Code.\n\nAutor: FengPwner</string>
+    <string name="about_open_github">GitHub öffnen</string>
+    <string name="author_footer">Autor: FengPwner</string>
+    <string name="app_icon_desc">App-Symbol</string>
+</resources>

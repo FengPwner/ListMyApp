@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="consent_title">설치된 앱 목록 접근</string>
+    <string name="consent_message">이 앱은 기기에 설치된 앱 목록을 읽습니다. 기기 내 표시와 공유 텍스트 생성에만 사용하며 서버로 전송하지 않습니다.\n\n\"동의 후 불러오기\"를 누르세요.</string>
+    <string name="consent_agree">동의 후 불러오기</string>
+    <string name="consent_deny">나중에</string>
+    <string name="loading">앱 목록 불러오는 중…</string>
+    <string name="search_hint">앱 이름 또는 패키지명 검색</string>
+    <string name="select_all">전체 선택</string>
+    <string name="tab_all">전체</string>
+    <string name="tab_system">시스템</string>
+    <string name="tab_user">사용자</string>
+    <string name="label_format">형식</string>
+    <string name="label_detail">내용</string>
+    <string name="format_text">일반 텍스트</string>
+    <string name="format_java">Java</string>
+    <string name="detail_basic">이름만</string>
+    <string name="detail_full">+ 패키지명</string>
+    <string name="share_button">선택한 앱 공유</string>
+    <string name="share_subject">내 앱 목록</string>
+    <string name="share_chooser_title">앱 목록 공유</string>
+    <string name="toast_no_selection">먼저 앱을 선택하세요</string>
+    <string name="toast_refreshed">목록을 새로고침했습니다</string>
+    <string name="toast_no_browser">링크를 열 브라우저가 없습니다</string>
+    <string name="count_format">표시 %1$d / 전체 %2$d개 · 선택 %3$d개</string>
+    <string name="empty_no_match">일치하는 앱이 없습니다</string>
+    <string name="empty_no_auth">아직 권한이 없습니다.\n여기를 눌러 허용하세요.</string>
+    <string name="action_refresh">새로고침</string>
+    <string name="action_about">정보</string>
+    <string name="about_title">ListMyApp 정보</string>
+    <string name="about_message">ListMyApp v1.1\n\n설치된 앱 목록을 텍스트 또는 Java 코드로 일괄 공유합니다.\n\n제작자: FengPwner</string>
+    <string name="about_open_github">GitHub 열기</string>
+    <string name="author_footer">제작자: FengPwner</string>
+    <string name="app_icon_desc">앱 아이콘</string>
+</resources>

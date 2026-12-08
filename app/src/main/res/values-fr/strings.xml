@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="consent_title">Accès aux applis installées</string>
+    <string name="consent_message">Cette appli lit la liste des applis installées, uniquement pour l\'afficher localement et générer du texte à partager. Rien n\'est envoyé à un serveur.\n\nAppuyez sur « Accepter et charger ».</string>
+    <string name="consent_agree">Accepter et charger</string>
+    <string name="consent_deny">Plus tard</string>
+    <string name="loading">Chargement des applis…</string>
+    <string name="search_hint">Rechercher nom ou paquet</string>
+    <string name="select_all">Tout sélectionner</string>
+    <string name="tab_all">Toutes</string>
+    <string name="tab_system">Système</string>
+    <string name="tab_user">Utilisateur</string>
+    <string name="label_format">Format</string>
+    <string name="label_detail">Détail</string>
+    <string name="format_text">Texte brut</string>
+    <string name="format_java">Java</string>
+    <string name="detail_basic">Noms seuls</string>
+    <string name="detail_full">+ Paquet</string>
+    <string name="share_button">Partager la sélection</string>
+    <string name="share_subject">Ma liste d\'applis</string>
+    <string name="share_chooser_title">Partager la liste d\'applis</string>
+    <string name="toast_no_selection">Sélectionnez d\'abord des applis</string>
+    <string name="toast_refreshed">Liste actualisée</string>
+    <string name="toast_no_browser">Aucun navigateur pour ouvrir le lien</string>
+    <string name="count_format">%1$d affichées / %2$d au total · %3$d sélectionnées</string>
+    <string name="empty_no_match">Aucune appli correspondante</string>
+    <string name="empty_no_auth">Pas encore autorisé.\nAppuyez ici pour autoriser.</string>
+    <string name="action_refresh">Actualiser</string>
+    <string name="action_about">À propos</string>
+    <string name="about_title">À propos de ListMyApp</string>
+    <string name="about_message">ListMyApp v1.1\n\nPartagez vos applis installées en texte ou en code Java.\n\nAuteur : FengPwner</string>
+    <string name="about_open_github">Ouvrir GitHub</string>
+    <string name="author_footer">Auteur : FengPwner</string>
+    <string name="app_icon_desc">Icône d\'appli</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="consent_title">获取已安装应用列表</string>
+    <string name="consent_message">本应用需要读取你设备上已安装的应用列表，仅用于在本机展示和生成分享文本，不会上传到任何服务器。\n\n点击“同意并加载”开始读取。</string>
+    <string name="consent_agree">同意并加载</string>
+    <string name="consent_deny">暂不授权</string>
+    <string name="loading">正在加载应用列表…</string>
+    <string name="search_hint">搜索应用名或包名</string>
+    <string name="select_all">全选</string>
+    <string name="tab_all">全部</string>
+    <string name="tab_system">系统</string>
+    <string name="tab_user">用户</string>
+    <string name="label_format">格式</string>
+    <string name="label_detail">内容</string>
+    <string name="format_text">纯文本</string>
+    <string name="format_java">Java</string>
+    <string name="detail_basic">基本（仅名字）</string>
+    <string name="detail_full">详细（含包名）</string>
+    <string name="share_button">分享所选应用</string>
+    <string name="share_subject">我的应用列表</string>
+    <string name="share_chooser_title">分享应用列表</string>
+    <string name="toast_no_selection">请先勾选要分享的应用</string>
+    <string name="toast_refreshed">列表已刷新</string>
+    <string name="toast_no_browser">没有可用于打开链接的浏览器</string>
+    <string name="count_format">显示 %1$d / 共 %2$d 个 · 已选 %3$d 个</string>
+    <string name="empty_no_match">没有匹配的应用</string>
+    <string name="empty_no_auth">尚未授权读取应用列表。\n点击此处重新授权。</string>
+    <string name="action_refresh">刷新</string>
+    <string name="action_about">关于</string>
+    <string name="about_title">关于 ListMyApp</string>
+    <string name="about_message">ListMyApp v1.1\n\n批量分享你已安装的应用列表，支持纯文本和 Java 代码两种格式。\n\n作者：FengPwner</string>
+    <string name="about_open_github">打开 GitHub</string>
+    <string name="author_footer">作者：FengPwner</string>
+    <string name="app_icon_desc">应用图标</string>
+</resources>
